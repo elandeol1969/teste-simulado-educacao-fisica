@@ -1,0 +1,1406 @@
+[
+  {
+    "enunciado": "Qual o nome original do futsal e onde ele foi criado?",
+    "alternativas": {
+      "A": {
+        "texto": "O nome original era 'Futebol de Salão' e foi criado no Brasil.",
+        "explicacao_incorreta": "O nome 'Futebol de Salão' é a forma como o esporte ficou conhecido no Brasil, mas seu nome original na criação era 'Indoor Football'. Além disso, ele foi criado no Uruguai, não no Brasil."
+      },
+      "B": {
+        "texto": "O nome original era 'Indoor Football' e foi criado no Uruguai nos anos 30.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "O nome original era 'Handebol de Salão' e foi criado na Argentina.",
+        "explicacao_incorreta": "O nome está incorreto, misturando com outro esporte. O local de criação também está errado; o futsal foi criado no Uruguai."
+      },
+      "D": {
+        "texto": "O nome original era 'Futebol de Cinco' e foi criado pelo professor Karl Schelenz.",
+        "explicacao_incorreta": "O nome e o criador estão incorretos. 'Futebol de Cinco' não é mencionado como nome original e Karl Schelenz é o criador do handebol."
+      },
+      "E": {
+        "texto": "O nome original era 'Indoor Football' e foi criado no Brasil em 1935.",
+        "explicacao_incorreta": "Embora o nome original esteja correto, o local e o ano de criação estão errados. O futsal foi criado no Uruguai nos anos 30 e chegou ao Brasil em 1935."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "De acordo com o texto, o futsal surgiu nos anos 30 no Uruguai e seu primeiro nome foi 'Indoor Football', que em tradução literal significa 'futebol no interior'."
+  },
+  {
+    "enunciado": "Quem foi o responsável pela criação do futsal?",
+    "alternativas": {
+      "A": {
+        "texto": "Karl Schelenz.",
+        "explicacao_incorreta": "Karl Schelenz foi o criador do handebol, conforme o texto sobre esse esporte, e não do futsal."
+      },
+      "B": {
+        "texto": "Um grupo de professores da Associação Cristã de Moços de São Paulo.",
+        "explicacao_incorreta": "A Associação Cristã de Moços está relacionada à origem do esporte, mas o criador foi uma pessoa específica e a criação ocorreu em Montevidéu, não em São Paulo."
+      },
+      "C": {
+        "texto": "Juan Carlos Ceriani Gravier.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "A Federação Internacional de Futebol (FIFA).",
+        "explicacao_incorreta": "A FIFA é uma das organizações que hoje rege o futsal, mas não foi a responsável por sua criação original. A criação foi anterior à sua gestão."
+      },
+      "E": {
+        "texto": "A Confederação Brasileira de Futsal (CBFS).",
+        "explicacao_incorreta": "A CBFS é a entidade que organiza o futsal no Brasil, mas o esporte foi criado no Uruguai por Juan Carlos Ceriani Gravier."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto 'Histórico e Regras do Futsal' afirma claramente que o responsável pela criação do futsal foi o professor de educação física Juan Carlos Ceriani Gravier da ACM (Associação Cristã de Moços)."
+  },
+  {
+    "enunciado": "Qual a duração total de uma partida de futsal e como ela é dividida?",
+    "alternativas": {
+      "A": {
+        "texto": "90 minutos, divididos em dois tempos de 45 minutos.",
+        "explicacao_incorreta": "Essa é a duração de uma partida de futebol de campo, não de futsal. O futsal tem um tempo de jogo menor."
+      },
+      "B": {
+        "texto": "40 minutos, divididos em dois tempos de 20 minutos com um intervalo de 10 minutos entre eles.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "60 minutos, divididos em dois tempos de 30 minutos.",
+        "explicacao_incorreta": "Esta é a duração de uma partida de handebol. A partida de futsal tem duração total de 40 minutos."
+      },
+      "D": {
+        "texto": "50 minutos, divididos em dois tempos de 25 minutos com um intervalo de 15 minutos.",
+        "explicacao_incorreta": "A duração dos tempos e do intervalo está incorreta. O texto especifica tempos de 20 minutos e intervalo de 10 minutos."
+      },
+      "E": {
+        "texto": "40 minutos, divididos em quatro quartos de 10 minutos.",
+        "explicacao_incorreta": "A duração total está correta, mas a divisão está errada. O futsal é dividido em dois tempos, não em quatro quartos."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto informa na seção 'Regras e características do Futsal' que o tempo total de jogo é de 40 minutos, ou seja, são dois tempos de 20 minutos com um intervalo de 10 minutos entre eles."
+  },
+  {
+    "enunciado": "Quantos jogadores cada time de futsal possui em quadra e qual a regra sobre substituições?",
+    "alternativas": {
+      "A": {
+        "texto": "7 jogadores em quadra e as substituições são limitadas a 3 por time.",
+        "explicacao_incorreta": "O número de jogadores (7) corresponde ao handebol. No futsal, são 5 jogadores e as substituições são ilimitadas."
+      },
+      "B": {
+        "texto": "11 jogadores em quadra e as substituições são ilimitadas.",
+        "explicacao_incorreta": "O número de jogadores (11) corresponde ao futebol de campo. O futsal tem menos jogadores em quadra."
+      },
+      "C": {
+        "texto": "5 jogadores em quadra, incluindo o goleiro, e não há limite para substituições.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "5 jogadores em quadra e as substituições só podem ocorrer com o jogo parado.",
+        "explicacao_incorreta": "Embora o número de jogadores esteja correto, a regra de substituição está incompleta e pode induzir ao erro. O texto destaca que não há limite e que elas podem ocorrer a qualquer momento."
+      },
+      "E": {
+        "texto": "6 jogadores em quadra e as substituições são ilimitadas.",
+        "explicacao_incorreta": "O número de jogadores por equipe em quadra está incorreto. São 5 jogadores, não 6."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto menciona na seção 'Jogadores' que o futsal possui dois times de 5 jogadores cada. Na página seguinte, afirma que 'No futsal não há um limite para substituição de jogadores e elas podem ocorrer em qualquer momento do jogo'."
+  },
+  {
+    "enunciado": "Qual era uma das principais diferenças da bola de futsal em seus primórdios em comparação com a de futebol de campo?",
+    "alternativas": {
+      "A": {
+        "texto": "A bola de futsal era mais leve para facilitar os chutes.",
+        "explicacao_incorreta": "O texto afirma o contrário. Inicialmente, tentou-se usar uma bola mais leve, mas ela saía muito da quadra, levando ao aumento do seu peso."
+      },
+      "B": {
+        "texto": "A bola de futsal era exatamente igual à de futebol de campo.",
+        "explicacao_incorreta": "O texto deixa claro que houve adaptações na bola. Atualmente, a bola de futsal é mais pesada que a de futebol de campo."
+      },
+      "C": {
+        "texto": "A bola de futsal era mais pesada para que não saísse da quadra com facilidade.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "A bola de futsal era feita de borracha maciça, enquanto a de campo era de couro.",
+        "explicacao_incorreta": "O texto não menciona que a bola era de borracha maciça, apenas que seu peso foi sendo aumentado para melhor se adaptar ao jogo em quadra."
+      },
+      "E": {
+        "texto": "A bola de futsal não tinha costura.",
+        "explicacao_incorreta": "Não há nenhuma informação no texto que suporte essa afirmação sobre a ausência de costura na bola."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto explica que, no início, a bola era mais leve, mas isso fazia com que ela saísse muito fácil da quadra. Por isso, 'o seu peso foi sendo aumentado'. Atualmente, 'a bola de futsal é mais pesada do que a de futebol de campo'."
+  },
+  {
+    "enunciado": "Qual atleta e professor de educação física é creditado pela criação do handebol em 1919?",
+    "alternativas": {
+      "A": {
+        "texto": "Juan Carlos Ceriani Gravier.",
+        "explicacao_incorreta": "Este é o criador do futsal, não do handebol."
+      },
+      "B": {
+        "texto": "Barão Pierre de Coubertin.",
+        "explicacao_incorreta": "Pierre de Coubertin é o fundador dos Jogos Olímpicos modernos, não o criador do handebol."
+      },
+      "C": {
+        "texto": "James Naismith.",
+        "explicacao_incorreta": "James Naismith é o inventor do basquetebol, outro esporte coletivo."
+      },
+      "D": {
+        "texto": "Karl Schelenz.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "William G. Morgan.",
+        "explicacao_incorreta": "William G. Morgan é o criador do voleibol."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto 'História e Regras do Handebol' afirma que 'O handebol foi criado pelo em 1919 pelo atleta e professor de educação física alemão Karl Schelenz (1890-1956)'."
+  },
+  {
+    "enunciado": "Qual foi uma das principais modificações que o handebol sofreu desde sua criação até o formato que conhecemos hoje?",
+    "alternativas": {
+      "A": {
+        "texto": "O esporte deixou de ser jogado com os pés e passou a ser jogado com as mãos.",
+        "explicacao_incorreta": "O handebol sempre foi um esporte jogado com as mãos, como o próprio nome ('hand' significa mão) sugere."
+      },
+      "B": {
+        "texto": "O número de jogadores por equipe aumentou de 7 para 11.",
+        "explicacao_incorreta": "Ocorreu o inverso. O texto explica que no início o handebol era jogado com 11 jogadores e, posteriormente, passou a ser disputado por equipes de 7 jogadores."
+      },
+      "C": {
+        "texto": "O local de jogo mudou de quadras fechadas para campos abertos (gramados).",
+        "explicacao_incorreta": "A mudança foi na direção oposta. O texto afirma que o jogo era ao ar livre (em gramados) e passou para quadras fechadas."
+      },
+      "D": {
+        "texto": "O esporte passou de um jogo ao ar livre com 11 jogadores para um jogo em quadras fechadas com 7 jogadores.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "A bola, que era de couro, passou a ser de plástico para ficar mais leve.",
+        "explicacao_incorreta": "O texto informa que a bola é feita de couro, mas não menciona uma mudança para o plástico ou uma busca por deixá-la mais leve."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "Conforme o texto, 'desde sua criação, o handebol tal qual o conhecemos hoje sofreu algumas modificações. O local de jogo, por exemplo, era ao ar livre (em gramados) e os espaços eram menores. (...) Quando foi criado, ele continha um total de 22 jogadores em campo, ou seja, 11 em cada equipe. (...) No final dos anos 30 o handebol passou a ser um esporte oficial Jogos Olímpicos de Berlim. Nesse momento, o jogo ainda era disputado por duas equipes de 11 jogadores cada.'"
+  },
+  {
+    "enunciado": "Qual a alternativa abaixo que indica corretamente quando o handebol se difundiu pela Europa?",
+    "alternativas": {
+      "A": {
+        "texto": "Durante a Primeira Guerra Mundial.",
+        "explicacao_incorreta": null
+      },
+      "B": {
+        "texto": "Logo após sua criação em 1919.",
+        "explicacao_incorreta": "O texto afirma que, 'como foi criado por um alemão, ele começou a ser jogado em Berlim, na Alemanha durante a primeira guerra mundial!', indicando que a difusão começou nesse período."
+      },
+      "C": {
+        "texto": "Apenas nos anos 50, com a criação da Confederação Brasileira de Handebol.",
+        "explicacao_incorreta": "A difusão na Europa ocorreu muito antes. A Confederação Brasileira de Handebol foi fundada em 1979 e está relacionada à organização do esporte no Brasil."
+      },
+      "D": {
+        "texto": "No século XXI, com a globalização dos esportes.",
+        "explicacao_incorreta": "A difusão do handebol na Europa é muito mais antiga, datando do período da Primeira Guerra Mundial."
+      },
+      "E": {
+        "texto": "Quando foi incluído pela primeira vez nos Jogos Olímpicos de Berlim.",
+        "explicacao_incorreta": "Sua difusão pela Europa já havia começado antes de sua inclusão nos Jogos Olímpicos, durante a Primeira Guerra Mundial."
+      }
+    },
+    "respostaCorreta": "A",
+    "justificativa": "O texto afirma que, como o handebol 'foi criado por um alemão, ele começou a ser jogado em Berlim, na Alemanha durante a primeira guerra mundial! No entanto, não demorou muito para que ele se difundisse pela Europa'."
+  },
+  {
+    "enunciado": "Qual a definição de 'Primeiros Socorros'?",
+    "alternativas": {
+      "A": {
+        "texto": "O tratamento definitivo realizado em um hospital para curar a vítima.",
+        "explicacao_incorreta": "Os primeiros socorros são os cuidados imediatos e provisórios, prestados antes da assistência médica especializada ou do tratamento definitivo."
+      },
+      "B": {
+        "texto": "Cuidados imediatos prestados a uma pessoa, fora do ambiente hospitalar, até a chegada de assistência médica especializada.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Apenas o transporte da vítima do local do acidente até o hospital.",
+        "explicacao_incorreta": "O transporte é um dos objetivos dos primeiros socorros, mas a definição é mais ampla, incluindo os cuidados iniciais para estabilizar a vítima."
+      },
+      "D": {
+        "texto": "Um conjunto de procedimentos que só podem ser realizados por médicos ou enfermeiros.",
+        "explicacao_incorreta": "O texto define o 'Socorrista' como uma pessoa tecnicamente capacitada, mas o 'Prestador de Socorro' pode ser qualquer pessoa, mesmo com conhecimento mínimo, que presta o primeiro atendimento."
+      },
+      "E": {
+        "texto": "A avaliação dos danos materiais em um local de acidente.",
+        "explicacao_incorreta": "O foco dos primeiros socorros é a vítima (a pessoa), não os danos materiais."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto define Primeiros Socorros como 'os cuidados imediatos prestados a uma pessoa, fora do ambiente hospitalar, cujo estado físico, psíquico e ou emocional, coloquem em perigo sua vida ou sua saúde, com o objetivo de manter suas funções vitais e evitar o agravamento de suas condições (estabilização), até que receba assistência médica especializada'."
+  },
+  {
+    "enunciado": "Qual é a principal diferença entre um 'Prestador de Socorro' e um 'Socorrista'?",
+    "alternativas": {
+      "A": {
+        "texto": "Não há diferença, os dois termos significam a mesma coisa.",
+        "explicacao_incorreta": "O texto apresenta definições distintas para cada termo, indicando uma diferença no nível de conhecimento e capacitação."
+      },
+      "B": {
+        "texto": "O Prestador de Socorro é um profissional da saúde, enquanto o Socorrista é um leigo.",
+        "explicacao_incorreta": "A distinção não se baseia na profissão, mas na capacitação técnica. O Socorrista é a pessoa tecnicamente capacitada, que pode ou não ser um profissional da saúde."
+      },
+      "C": {
+        "texto": "O Prestador de Socorro é qualquer pessoa que ajuda, mesmo com pouco conhecimento, enquanto o Socorrista é tecnicamente capacitado para o atendimento pré-hospitalar.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "O Socorrista apenas chama a emergência, enquanto o Prestador de Socorro realiza os procedimentos.",
+        "explicacao_incorreta": "O Socorrista é quem realiza os procedimentos de forma técnica. Chamar a emergência é uma das primeiras e mais importantes ações de qualquer pessoa que presta socorro."
+      },
+      "E": {
+        "texto": "O Prestador de Socorro trabalha em hospitais e o Socorrista em ambulâncias.",
+        "explicacao_incorreta": "A definição não está ligada ao local de trabalho, mas ao nível de treinamento para o atendimento inicial à vítima."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto define 'Prestador de Socorro' como uma 'pessoa leiga, mas com o mínimo desconhecimento capaz de prestar atendimento a uma vítima até a chegada do socorro especializado'. Já o 'Socorrista' é a 'pessoa tecnicamente capacitada para, com segurança, avaliar e identificar problemas que comprometam a vida [...] e prestar o adequado socorro pré-hospitalar'."
+  },
+  {
+    "enunciado": "O que é 'Omissão de Socorro' e qual sua consequência legal?",
+    "alternativas": {
+      "A": {
+        "texto": "É prestar socorro de forma errada, podendo agravar a lesão da vítima. Não tem consequência legal.",
+        "explicacao_incorreta": "Prestar socorro de forma errada não é a definição de omissão. Omissão é 'deixar de prestar socorro', e isso é crime."
+      },
+      "B": {
+        "texto": "É deixar de prestar assistência à vítima de acidente ou pessoa em perigo, sendo considerado crime segundo o Código Penal Brasileiro.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "É chamar a ambulância, mas não ficar ao lado da vítima até ela chegar. É uma infração de trânsito.",
+        "explicacao_incorreta": "A omissão de socorro é um crime previsto no Código Penal, não apenas uma infração de trânsito. A definição é mais ampla do que apenas não ficar ao lado da vítima."
+      },
+      "D": {
+        "texto": "É um ato recomendado quando não se tem treinamento, para não atrapalhar. Não é crime.",
+        "explicacao_incorreta": "O texto é claro ao afirmar que deixar de prestar socorro é crime. Mesmo sem treinamento, a pessoa tem o dever de, no mínimo, chamar o socorro especializado."
+      },
+      "E": {
+        "texto": "É se recusar a transportar a vítima no próprio carro. É uma atitude antiética, mas não ilegal.",
+        "explicacao_incorreta": "A omissão de socorro é ilegal (crime). A recusa em ajudar pode se enquadrar na definição, dependendo da situação."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre 'Omissão de Socorro' explica que 'Deixar de prestar socorro, ou seja, não dar nenhuma assistência a vítima de acidente ou a pessoa em perigo iminente podendo fazê-lo, é crime segundo o artigo 135 do Código Penal Brasileiro'."
+  },
+  {
+    "enunciado": "Qual dos itens abaixo NÃO é um dos objetivos dos Primeiros Socorros?",
+    "alternativas": {
+      "A": {
+        "texto": "Preservar a vida.",
+        "explicacao_incorreta": "Preservar a vida é o primeiro e mais importante objetivo dos primeiros socorros listado no texto."
+      },
+      "B": {
+        "texto": "Prevenir complicações.",
+        "explicacao_incorreta": "Prevenir complicações, ou seja, evitar o agravamento do estado da vítima, é um dos objetivos fundamentais dos primeiros socorros."
+      },
+      "C": {
+        "texto": "Aplicar medicação e dar um diagnóstico definitivo.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Reduzir o sofrimento.",
+        "explicacao_incorreta": "Reduzir o sofrimento da vítima é explicitamente mencionado como um dos objetivos dos primeiros socorros."
+      },
+      "E": {
+        "texto": "Proporcionar transporte adequado.",
+        "explicacao_incorreta": "Proporcionar transporte adequado, possibilitando melhores condições para receber o tratamento definitivo, é um dos objetivos listados."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Os objetivos listados são: Preservar a vida, Reduzir o sofrimento, Prevenir complicações e Proporcionar transporte adequado. Aplicar medicação e dar um diagnóstico definitivo são atribuições da equipe médica especializada, não do socorrista leigo."
+  },
+  {
+    "enunciado": "Qual é o primeiro mandamento do socorrista, considerado fundamental antes de qualquer ação?",
+    "alternativas": {
+      "A": {
+        "texto": "Manter a calma.",
+        "explicacao_incorreta": null
+      },
+      "B": {
+        "texto": "Verificar a respiração da vítima.",
+        "explicacao_incorreta": "Verificar a respiração é uma etapa crucial da avaliação da vítima, mas o mandamento principal que precede todas as ações é manter a calma."
+      },
+      "C": {
+        "texto": "Ligar para o socorro (193).",
+        "explicacao_incorreta": "Ligar para o socorro é o terceiro mandamento listado, uma ação essencial, mas que deve ser precedida pela calma e pela garantia da segurança."
+      },
+      "D": {
+        "texto": "Afastar os curiosos.",
+        "explicacao_incorreta": "Afastar os curiosos é o sexto mandamento, importante para manter o controle da situação, mas não é o primeiro passo."
+      },
+      "E": {
+        "texto": "Ser socorrista e não herói.",
+        "explicacao_incorreta": "Este é o décimo mandamento, um lembrete importante sobre os limites da atuação do socorrista, mas não é a primeira orientação."
+      }
+    },
+    "respostaCorreta": "A",
+    "justificativa": "O texto 'Os 10 mandamentos do Socorrista' lista como primeiro mandamento: '1º - Mantenha a calma'."
+  },
+  {
+    "enunciado": "Na abordagem à vítima, qual é o primeiro passo da AVALIAÇÃO PRIMÁRIA?",
+    "alternativas": {
+      "A": {
+        "texto": "Avaliar a Vítima (verificar a consciência).",
+        "explicacao_incorreta": "Avaliar a vítima é o segundo passo da avaliação primária. O primeiro é garantir a segurança do local."
+      },
+      "B": {
+        "texto": "Aplicar o ABCDE da vida.",
+        "explicacao_incorreta": "O ABCDE é o método usado no segundo passo (Avaliar a Vítima), não é o primeiro passo da abordagem geral."
+      },
+      "C": {
+        "texto": "Avaliar o Local (garantir a segurança).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Classificar a vítima como clínica ou de trauma.",
+        "explicacao_incorreta": "A classificação da vítima ocorre após as avaliações primária e secundária, não é o primeiro passo da abordagem."
+      },
+      "E": {
+        "texto": "Ligar para o número de emergência (193).",
+        "explicacao_incorreta": "Chamar a emergência é uma ação crucial, mas a primeira etapa da avaliação no local é verificar a segurança para evitar novas vítimas (incluindo o socorrista)."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto, na seção 'Abordagem da vítima - principais etapas', estabelece que a 'AVALIAÇÃO PRIMÁRIA' começa com o '1º Avaliar o Local'. A orientação é: 'Consiste na primeira avaliação feita ao chegar ao local do acidente, antes de se iniciar o socorro: Observar se existem perigos'."
+  },
+  {
+    "enunciado": "Na avaliação da vítima, o que significa a letra 'A' na sequência 'ABCDE' da vida?",
+    "alternativas": {
+      "A": {
+        "texto": "Atendimento rápido.",
+        "explicacao_incorreta": "Embora o atendimento deva ser rápido, a letra 'A' na sequência mnemônica se refere a 'Abertura das vias aéreas'."
+      },
+      "B": {
+        "texto": "Abertura das vias aéreas com controle da cervical.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Avaliação neurológica.",
+        "explicacao_incorreta": "A avaliação neurológica corresponde à letra 'D' (Disability) na sequência ABCDE."
+      },
+      "D": {
+        "texto": "Afrouxar as roupas da vítima.",
+        "explicacao_incorreta": "Afrouxar as roupas pode ser parte da exposição da vítima, que corresponde à letra 'E' (Exposição)."
+      },
+      "E": {
+        "texto": "Analisar a circulação e hemorragias.",
+        "explicacao_incorreta": "A análise da circulação e controle de hemorragias corresponde à letra 'C' (Circulation) na sequência."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto descreve a sequência 'ABCDE' na seção '2º Avaliar a Vítima', explicando que a letra 'A' significa: 'Abertura das vias aéreas com controle cervical - Estão desobstruídas? Existe lesão da cervical?'."
+  },
+  {
+    "enunciado": "No futsal, qual é o único jogador que pode tocar a bola com a mão de forma intencional e em que condição?",
+    "alternativas": {
+      "A": {
+        "texto": "Qualquer jogador, desde que esteja dentro da sua própria área.",
+        "explicacao_incorreta": "Apenas o goleiro pode usar as mãos, e somente dentro da sua área de gol."
+      },
+      "B": {
+        "texto": "O capitão do time, para ajeitar a bola em cobranças de falta.",
+        "explicacao_incorreta": "Nenhum jogador de linha pode usar as mãos intencionalmente. O capitão não tem essa permissão."
+      },
+      "C": {
+        "texto": "O goleiro, utilizando uma luva para defender a sua meta.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "O jogador fixo, pois ele é o responsável principal pela defesa.",
+        "explicacao_incorreta": "O fixo, apesar de ser um defensor, é um jogador de linha e segue a mesma regra de não poder usar as mãos."
+      },
+      "E": {
+        "texto": "Nenhum jogador pode usar as mãos; a bola só pode ser tocada com os pés, peito e cabeça.",
+        "explicacao_incorreta": "Esta afirmação ignora a função específica e a permissão do goleiro dentro de sua área."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto afirma na seção 'Regras e características do Futsal': 'No futsal nunca se deve colocar a mão na bola. O único jogador que pode é o goleiro que usa uma luva para defender a marcação do gol pela equipe adversária'."
+  },
+  {
+    "enunciado": "Qual o país de origem do Handebol?",
+    "alternativas": {
+      "A": {
+        "texto": "Uruguai.",
+        "explicacao_incorreta": "O Uruguai é o país de origem do futsal, não do handebol."
+      },
+      "B": {
+        "texto": "Brasil.",
+        "explicacao_incorreta": "O handebol foi introduzido no Brasil, mas sua criação ocorreu na Europa."
+      },
+      "C": {
+        "texto": "Estados Unidos.",
+        "explicacao_incorreta": "Os Estados Unidos são o berço de esportes como o basquete e o voleibol, mas não do handebol."
+      },
+      "D": {
+        "texto": "Alemanha.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Inglaterra.",
+        "explicacao_incorreta": "O texto menciona que o nome do esporte provém da língua inglesa ('hand' e 'ball'), mas sua criação é creditada a um alemão."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto sobre handebol afirma que ele 'foi criado pelo em 1919 pelo atleta e professor de educação física alemão Karl Schelenz'."
+  },
+  {
+    "enunciado": "O que o texto afirma sobre a representatividade do futsal no Brasil?",
+    "alternativas": {
+      "A": {
+        "texto": "É um esporte pouco praticado, sendo mais popular na Europa.",
+        "explicacao_incorreta": "O texto afirma exatamente o oposto, que o futsal tem grande representatividade e é muito praticado no Brasil."
+      },
+      "B": {
+        "texto": "É um esporte praticado exclusivamente por homens.",
+        "explicacao_incorreta": "O texto menciona que o futsal é o 'esporte mais praticado no país, por homens e mulheres'."
+      },
+      "C": {
+        "texto": "Tem grande representatividade e é o esporte mais praticado no país por homens e mulheres.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Sua prática se restringe principalmente às aulas de educação física nas escolas.",
+        "explicacao_incorreta": "Embora seja popular nas escolas, o texto não restringe sua prática apenas a esse ambiente, citando também campeonatos profissionais."
+      },
+      "E": {
+        "texto": "É menos popular que o handebol no Brasil.",
+        "explicacao_incorreta": "O texto sobre handebol afirma que este é menos praticado que outros esportes, enquanto o texto de futsal destaca sua grande popularidade."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O segundo parágrafo do texto sobre futsal diz: 'No Brasil, o futsal tem tido grande representatividade nas últimas décadas. Ao lado do futebol, é o esporte mais praticado no país, por homens e mulheres'."
+  },
+  {
+    "enunciado": "Qual foi a primeira federação de futsal fundada no Brasil?",
+    "alternativas": {
+      "A": {
+        "texto": "Federação de Futebol de Salão do Estado do Rio de Janeiro.",
+        "explicacao_incorreta": null
+      },
+      "B": {
+        "texto": "Confederação Brasileira de Futsal (CBFS).",
+        "explicacao_incorreta": "A CBFS é uma entidade nacional posterior à criação das federações estaduais."
+      },
+      "C": {
+        "texto": "Federação Internacional de Futebol de Salão (FIFUSA).",
+        "explicacao_incorreta": "A FIFUSA foi a primeira federação internacional, fundada em São Paulo, mas não foi a primeira federação do Brasil."
+      },
+      "D": {
+        "texto": "Federação Paulista de Futsal.",
+        "explicacao_incorreta": "As federações de São Paulo, Minas Gerais, Santa Catarina, Rio Grande do Sul, Paraná e Ceará foram fundadas na década de 50, após a do Rio de Janeiro."
+      },
+      "E": {
+        "texto": "Associação Mundial de Futsal (AMF).",
+        "explicacao_incorreta": "A AMF é uma organização internacional que sucedeu a FIFUSA, não uma federação brasileira."
+      }
+    },
+    "respostaCorreta": "A",
+    "justificativa": "O texto afirma: 'Em 1954 foi fundada a primeira federação desse esporte no Brasil chamada de 'Federação Metropolitana de Futebol de Salão'. Atualmente, ela chama-se 'Federação de Futebol de Salão do Estado do Rio de Janeiro''."
+  },
+  {
+    "enunciado": "Acerca do handebol, qual a dimensão oficial da quadra e o material do piso?",
+    "alternativas": {
+      "A": {
+        "texto": "40 por 20 metros, com piso de cimento.",
+        "explicacao_incorreta": "A dimensão está correta, mas o texto sobre handebol não especifica o material do piso. O texto de futsal menciona quadras, mas o de handebol não."
+      },
+      "B": {
+        "texto": "28 por 15 metros, com piso de madeira.",
+        "explicacao_incorreta": "Essas são as dimensões de uma quadra de basquete, não de handebol."
+      },
+      "C": {
+        "texto": "Quadras fechadas de 40 por 20 metros.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Gramados ao ar livre com 11 jogadores.",
+        "explicacao_incorreta": "Esta era a forma antiga de se jogar handebol, não a configuração atual descrita no texto."
+      },
+      "E": {
+        "texto": "A mesma dimensão da quadra de futsal, com 40 por 20 metros.",
+        "explicacao_incorreta": "Embora as dimensões possam ser as mesmas, a questão pede a informação conforme o texto de handebol, que menciona 'quadras fechadas de 40 por 20 metros' como a configuração moderna."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto sobre handebol explica a evolução do esporte e diz: 'Agora, o esporte é executado em quadras fechadas de 40 por 20 metros'."
+  },
+  {
+    "enunciado": "Qual é a segunda etapa da avaliação primária de uma vítima de acidente, realizada após a avaliação do local?",
+    "alternativas": {
+      "A": {
+        "texto": "Realizar a avaliação secundária.",
+        "explicacao_incorreta": "A avaliação secundária só é realizada após a conclusão de toda a avaliação primária (avaliação do local e da vítima)."
+      },
+      "B": {
+        "texto": "Avaliar a vítima, verificando seu estado e aplicando o ABCDE.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Ligar para o corpo de bombeiros (193).",
+        "explicacao_incorreta": "Ligar para o socorro é uma ação vital (3º mandamento), mas a segunda etapa metodológica da avaliação primária é focar na vítima."
+      },
+      "D": {
+        "texto": "Afastar os curiosos e distribuir tarefas.",
+        "explicacao_incorreta": "Essas ações fazem parte dos '10 mandamentos' e ajudam no controle da cena, mas não são a segunda etapa formal da avaliação da vítima."
+      },
+      "E": {
+        "texto": "Classificar a vítima como clínica ou de trauma.",
+        "explicacao_incorreta": "A classificação da vítima é um passo posterior, que ocorre após as avaliações primária e secundária para ajudar a entender a natureza do problema."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Conforme a seção 'Abordagem da vítima', a primeira etapa é '1º Avaliar o Local'. A segunda é '2º Avaliar a Vítima', que envolve verificar o estado da vítima e seguir a sequência ABCDE."
+  },
+  {
+    "enunciado": "No protocolo ABCDE de primeiros socorros, o que é verificado na letra 'C'?",
+    "alternativas": {
+      "A": {
+        "texto": "Consciência da vítima.",
+        "explicacao_incorreta": "A verificação do nível de consciência é feita na letra 'D' (Disability/Incapacidade neurológica)."
+      },
+      "B": {
+        "texto": "Controle da coluna cervical.",
+        "explicacao_incorreta": "O controle da cervical é a preocupação principal na letra 'A' (Abertura das vias aéreas)."
+      },
+      "C": {
+        "texto": "Circulação, hemorragia e controle do choque.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Capacidade respiratória.",
+        "explicacao_incorreta": "A avaliação da respiração é feita na letra 'B' (Boa ventilação)."
+      },
+      "E": {
+        "texto": "Calor corporal e proteção contra hipotermia.",
+        "explicacao_incorreta": "A proteção da vítima e o controle da temperatura fazem parte da letra 'E' (Exposição e proteção)."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto descreve a etapa 'C' do protocolo ABCDE como: 'C - Circulação, hemorragia e controle do choque - Existe pulso palpável? Há hemorragias graves?'."
+  },
+  {
+    "enunciado": "O que se recomenda como uma das precauções básicas ao se aproximar de um local de acidente, antes mesmo de iniciar o socorro?",
+    "alternativas": {
+      "A": {
+        "texto": "Iniciar imediatamente a reanimação cardiopulmonar.",
+        "explicacao_incorreta": "Iniciar qualquer procedimento na vítima sem antes avaliar a segurança do local é perigoso e vai contra a primeira etapa da avaliação primária."
+      },
+      "B": {
+        "texto": "Não pôr a própria vida em risco, avaliando perigos como fios elétricos e tráfego.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Remover a vítima do local o mais rápido possível.",
+        "explicacao_incorreta": "Remover a vítima sem critério pode agravar lesões, especialmente na coluna. A remoção só deve ser feita se houver perigo iminente no local."
+      },
+      "D": {
+        "texto": "Ignorar os curiosos para focar totalmente na vítima.",
+        "explicacao_incorreta": "Embora o foco seja a vítima, ignorar os curiosos pode ser perigoso. O ideal é assumir o controle da situação e afastá-los para garantir um ambiente seguro."
+      },
+      "E": {
+        "texto": "Verificar imediatamente os documentos da vítima para identificação.",
+        "explicacao_incorreta": "A prioridade máxima é a segurança e a estabilização da vida da vítima, não a sua identificação."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Na seção 'Atendimento às vítimas', o texto é enfático: 'Antes de qualquer procedimento, ao avaliar o local do acidente, veja se ele pode oferecer riscos para o acidentado e para você. EM HIPÓTESE NENHUMA PONHA SUA PRÓPRIA VIDA EM RISCO'."
+  },
+  {
+    "enunciado": "Qual o nome da primeira entidade internacional que regeu o futsal, fundada em 1971 em São Paulo?",
+    "alternativas": {
+      "A": {
+        "texto": "Federação Internacional de Futebol (FIFA).",
+        "explicacao_incorreta": "A FIFA passou a organizar o futsal posteriormente, mas a primeira entidade internacional foi outra."
+      },
+      "B": {
+        "texto": "Confederação Sul-Americana de Futebol (CONMEBOL).",
+        "explicacao_incorreta": "A CONMEBOL é uma confederação continental de futebol de campo, não a primeira entidade mundial de futsal."
+      },
+      "C": {
+        "texto": "Federação Internacional de Futebol de Salão (FIFUSA).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Associação Mundial de Futsal (AMF).",
+        "explicacao_incorreta": "A AMF é a sucessora da FIFUSA, fundada posteriormente."
+      },
+      "E": {
+        "texto": "Confederação Brasileira de Futsal (CBFS).",
+        "explicacao_incorreta": "A CBFS é uma entidade nacional do Brasil, não a primeira federação internacional."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto afirma: 'Em 1971 foi fundada em São Paulo a 'Federação Internacional de Futebol de Salão' (Fifusa). Na ocasião, estavam presentes representantes do Brasil, Argentina, Paraguai, Uruguai, Bolívia, Peru e Portugal'."
+  },
+  {
+    "enunciado": "No handebol, o que aconteceu no final dos anos 30, marcando um passo importante para a oficialização do esporte?",
+    "alternativas": {
+      "A": {
+        "texto": "O esporte mudou para quadras fechadas com 7 jogadores.",
+        "explicacao_incorreta": "Essa mudança foi gradual. No final dos anos 30, o esporte tornou-se olímpico, mas ainda era disputado com 11 jogadores."
+      },
+      "B": {
+        "texto": "A bola passou a ser feita de couro.",
+        "explicacao_incorreta": "O texto não especifica quando a bola passou a ser de couro, mas o marco histórico do final dos anos 30 foi outro."
+      },
+      "C": {
+        "texto": "O handebol passou a ser um esporte oficial nos Jogos Olímpicos de Berlim.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "A Confederação Brasileira de Handebol (CBHb) foi fundada.",
+        "explicacao_incorreta": "A CBHb foi fundada muito mais tarde, em 1979."
+      },
+      "E": {
+        "texto": "O professor Karl Schelenz publicou as regras oficiais pela primeira vez.",
+        "explicacao_incorreta": "Karl Schelenz criou o esporte em 1919. O evento marcante do final dos anos 30 foi sua inclusão nos Jogos Olímpicos."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto sobre handebol relata: 'No final dos anos 30 o handebol passou a ser um esporte oficial Jogos Olímpicos de Berlim. Nesse momento, o jogo ainda era disputado por duas equipes de 11 jogadores cada'."
+  },
+  {
+    "enunciado": "Qual das seguintes ações NÃO corresponde a um dos '10 mandamentos do Socorrista'?",
+    "alternativas": {
+      "A": {
+        "texto": "Manter sempre o bom-senso.",
+        "explicacao_incorreta": "O quinto mandamento é 'Mantenha sempre o bom-senso'."
+      },
+      "B": {
+        "texto": "Distribuir tarefas e afastar os curiosos.",
+        "explicacao_incorreta": "O sexto mandamento é 'Dê ordens, peça ajuda e afaste os curiosos' e o sétimo é 'Distribuia tarefas'."
+      },
+      "C": {
+        "texto": "Agir somente se tiver certeza absoluta do procedimento.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Evitar manobras intempestivas (realizar de forma imprudente).",
+        "explicacao_incorreta": "O oitavo mandamento é 'Evite manobras intempestivas (realizar deforma imprudente, com pressa)'."
+      },
+      "E": {
+        "texto": "Ligar para o atendimento pré-hospitalar assim que chegar ao local do socorro.",
+        "explicacao_incorreta": "O terceiro mandamento é 'Ao prestar socorro, é fundamental ligar para o atendimento pré-hospitalar assim que chegar ao local do socorro'."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Nenhum mandamento exige 'certeza absoluta'. O princípio é agir com bom-senso (5º), dentro dos seus limites (10º - 'Seja socorrista e não herói'), e, na dúvida, focar em manter a vítima segura e chamar ajuda especializada. A exigência de certeza absoluta poderia levar à paralisia e à omissão de socorro."
+  },
+  {
+    "enunciado": "O que significa a letra 'E' no protocolo de avaliação primária ABCDE?",
+    "alternativas": {
+      "A": {
+        "texto": "Estabilização da coluna.",
+        "explicacao_incorreta": "A estabilização da coluna é uma preocupação constante, iniciada na letra 'A', mas não é o significado da letra 'E'."
+      },
+      "B": {
+        "texto": "Exame neurológico completo.",
+        "explicacao_incorreta": "O exame neurológico (nível de consciência) corresponde à letra 'D' (Disability)."
+      },
+      "C": {
+        "texto": "Elevação das pernas da vítima.",
+        "explicacao_incorreta": "A elevação das pernas pode ser uma manobra para controle de choque (letra C), mas não é o significado da letra 'E'."
+      },
+      "D": {
+        "texto": "Exposição e proteção da vítima.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Emergência, indicando a necessidade de ligar para o socorro.",
+        "explicacao_incorreta": "Ligar para a emergência é uma ação paralela e prioritária, mas a letra 'E' do protocolo refere-se ao cuidado com a exposição e proteção do corpo da vítima."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto descreve a última etapa do protocolo como: 'E - Exposição e proteção da vítima'."
+  },
+  {
+    "enunciado": "Qual a principal função dos jogadores chamados de 'fixos' no futsal?",
+    "alternativas": {
+      "A": {
+        "texto": "Marcar gols, atuando como atacantes.",
+        "explicacao_incorreta": "A função principal de marcar gols é do pivô ou atacante. O fixo tem uma responsabilidade primariamente defensiva."
+      },
+      "B": {
+        "texto": "Organizar o time no meio da quadra, como os 'alas'.",
+        "explicacao_incorreta": "A organização e jogo pelas laterais são funções dos alas. O fixo atua de forma mais recuada."
+      },
+      "C": {
+        "texto": "Defender, com uma função equivalente à do zagueiro no futebol de campo.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Substituir o goleiro quando ele é expulso.",
+        "explicacao_incorreta": "Qualquer jogador de linha pode ir para o gol em caso de expulsão, mas a função tática do fixo não é essa."
+      },
+      "E": {
+        "texto": "Cobrar todos os tiros de canto e laterais.",
+        "explicacao_incorreta": "Qualquer jogador de linha pode cobrar as bolas paradas, não é uma função exclusiva do fixo."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Na seção 'Jogadores' do texto de futsal, é explicado: 'Além do goleiro, os jogadores chamados de fixos são responsáveis pela defesa. Esse equivale ao zagueiro no futebol de campo'."
+  },
+  {
+    "enunciado": "No handebol, quantos jogadores por equipe, incluindo o goleiro, estão em quadra durante uma partida oficial moderna?",
+    "alternativas": {
+      "A": {
+        "texto": "11 jogadores.",
+        "explicacao_incorreta": "Este era o número de jogadores na versão original do handebol de campo. A versão moderna de quadra tem menos jogadores."
+      },
+      "B": {
+        "texto": "5 jogadores.",
+        "explicacao_incorreta": "Este é o número de jogadores em uma equipe de futsal."
+      },
+      "C": {
+        "texto": "7 jogadores.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "9 jogadores.",
+        "explicacao_incorreta": "Este número de jogadores não corresponde a nenhuma das modalidades descritas nos textos."
+      },
+      "E": {
+        "texto": "6 jogadores mais o goleiro, totalizando 7.",
+        "explicacao_incorreta": "A alternativa 'C' já apresenta o total correto. O texto não faz a distinção '6 mais o goleiro', mas menciona o total de jogadores por equipe."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto de handebol, ao descrever a sua evolução, afirma que o jogo passou a ser jogado em quadras fechadas, e 'com a sua inclusão nos esportes olímpicos, ele passou a ser jogado por ambos os sexos', com equipes de 7 jogadores."
+  },
+  {
+    "enunciado": "Qual é a principal diferença entre a 'Vítima Clínica' e a 'Vítima de Trauma' na classificação de primeiros socorros?",
+    "alternativas": {
+      "A": {
+        "texto": "Vítima clínica sofreu um acidente de trânsito e a de trauma teve um mal súbito.",
+        "explicacao_incorreta": "A descrição está invertida. A vítima de trauma é que sofre lesões por acidentes, e a clínica apresenta disfunções fisiológicas como um mal súbito."
+      },
+      "B": {
+        "texto": "Vítima clínica apresenta disfunções fisiológicas (doenças), enquanto a de trauma apresenta lesões por acidentes (fraturas, ferimentos).",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Não há diferença, são apenas nomes diferentes para a mesma condição.",
+        "explicacao_incorreta": "O texto apresenta definições claras e distintas para cada tipo, indicando que são condições diferentes que podem exigir abordagens distintas."
+      },
+      "D": {
+        "texto": "Vítima clínica é sempre consciente e a de trauma é sempre inconsciente.",
+        "explicacao_incorreta": "O estado de consciência não define o tipo de vítima. Tanto uma vítima clínica (ex: desmaio) quanto uma de trauma (ex: pancada na cabeça) podem estar conscientes ou inconscientes."
+      },
+      "E": {
+        "texto": "Vítima clínica necessita de imobilização e a de trauma precisa de medicamentos.",
+        "explicacao_incorreta": "A necessidade de imobilização é característica do atendimento ao trauma. A necessidade de medicamentos é uma decisão médica, tanto para casos clínicos quanto de trauma."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Na seção 'CLASSIFICAÇÃO DA VÍTIMA', o texto define: 'Vítima Clínica: apresenta sinais e sintomas de disfunções com natureza fisiológicas, como doenças, etc.' e 'Vítima de Trauma: apresenta sinais e sintomas de natureza traumática, como possíveis fraturas. Devemos nesses casos atentar para a imobilização e estabilização da região suspeita de lesão'."
+  },
+  {
+    "enunciado": "Qual o tempo limite, em segundos, para a realização das cobranças no futsal?",
+    "alternativas": {
+      "A": {
+        "texto": "Não há tempo limite.",
+        "explicacao_incorreta": "O texto especifica claramente que existe um tempo limite para as cobranças."
+      },
+      "B": {
+        "texto": "10 segundos.",
+        "explicacao_incorreta": "O tempo limite é menor que 10 segundos."
+      },
+      "C": {
+        "texto": "4 segundos.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "5 segundos.",
+        "explicacao_incorreta": "O tempo é de 4 segundos, conforme a regra mencionada no texto."
+      },
+      "E": {
+        "texto": "O tempo que o árbitro determinar.",
+        "explicacao_incorreta": "A regra estabelece um tempo fixo, não fica a critério do árbitro em cada lance."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "No final da página 2 do texto de futsal, é afirmado que 'As cobranças são realizadas em até 4 segundos e devem ser cobradas com o pé'."
+  },
+  {
+    "enunciado": "Qual das seguintes cidades NÃO foi mencionada como uma das primeiras a ter uma federação de futsal no Brasil na década de 50?",
+    "alternativas": {
+      "A": {
+        "texto": "São Paulo.",
+        "explicacao_incorreta": "São Paulo é mencionada como uma das cidades que fundaram federações na década de 50."
+      },
+      "B": {
+        "texto": "Rio Grande do Sul.",
+        "explicacao_incorreta": "Rio Grande do Sul é mencionado como um dos estados que fundaram federações na década de 50."
+      },
+      "C": {
+        "texto": "Paraná.",
+        "explicacao_incorreta": "Paraná é mencionado como um dos estados que fundaram federações na década de 50."
+      },
+      "D": {
+        "texto": "Brasília.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Minas Gerais.",
+        "explicacao_incorreta": "Minas Gerais é mencionada como um dos estados que fundaram federações na década de 50."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto cita que, na década de 50, foram fundadas federações em São Paulo, Minas Gerais, Santa Catarina, Rio Grande do Sul, Paraná e Ceará. Brasília não está na lista."
+  },
+  {
+    "enunciado": "Quando foi fundada a Confederação Brasileira de Handebol (CBHb) e onde fica sua sede?",
+    "alternativas": {
+      "A": {
+        "texto": "Em 1940, em São Paulo.",
+        "explicacao_incorreta": "Em 1940 foi fundada em São Paulo a Federação Paulista de Handebol, não a Confederação Brasileira."
+      },
+      "B": {
+        "texto": "Em 1919, em Berlim.",
+        "explicacao_incorreta": "Esta é a data e local de criação do esporte, não da fundação da confederação brasileira."
+      },
+      "C": {
+        "texto": "Em 1979, em Aracaju (Sergipe).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "No final dos anos 30, no Rio de Janeiro.",
+        "explicacao_incorreta": "No final dos anos 30 o esporte se tornou olímpico. A fundação da CBHb foi muito depois."
+      },
+      "E": {
+        "texto": "Em 1971, em São Paulo.",
+        "explicacao_incorreta": "Em 1971 foi fundada a FIFUSA (entidade internacional de futsal), não a CBHb."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto sobre Handebol no Brasil informa: 'Em 1979 foi fundada a Confederação Brasileira de Handebol (CBHb) com sede na cidade de Aracaju (Sergipe)'."
+  },
+  {
+    "enunciado": "Qual é o terceiro mandamento do socorrista, considerado fundamental para garantir ajuda especializada?",
+    "alternativas": {
+      "A": {
+        "texto": "Manter a calma.",
+        "explicacao_incorreta": "Manter a calma é o primeiro mandamento."
+      },
+      "B": {
+        "texto": "Ter em mente a seguinte ordem de segurança.",
+        "explicacao_incorreta": "Ter a ordem de segurança em mente é o segundo mandamento."
+      },
+      "C": {
+        "texto": "Sempre verificar se há riscos no local.",
+        "explicacao_incorreta": "Verificar os riscos faz parte do segundo e do quarto mandamentos."
+      },
+      "D": {
+        "texto": "Ligar para o atendimento pré-hospitalar (ex: 193).",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Manter sempre o bom-senso.",
+        "explicacao_incorreta": "Manter o bom-senso é o quinto mandamento."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto lista como terceiro mandamento: 'Ao prestar socorro, é fundamental ligar para o atendimento pré-hospitalar assim que chegar ao local do socorro. Podemos, por exemplo, discar 193 (número do corpo de bombeiros)'."
+  },
+  {
+    "enunciado": "No contexto da avaliação da vítima (ABCDE), o que é avaliado na letra 'D'?",
+    "alternativas": {
+      "A": {
+        "texto": "Dor e desconforto da vítima.",
+        "explicacao_incorreta": "A dor é um sintoma importante, mas a letra 'D' se refere especificamente à avaliação neurológica."
+      },
+      "B": {
+        "texto": "Danos e deformidades visíveis.",
+        "explicacao_incorreta": "A busca por lesões e deformidades faz parte da avaliação secundária, após a estabilização primária."
+      },
+      "C": {
+        "texto": "Disability (incapacidade / estado neurológico).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Desobstrução das vias aéreas.",
+        "explicacao_incorreta": "A desobstrução das vias aéreas é avaliada na letra 'A'."
+      },
+      "E": {
+        "texto": "Documentos e identificação da vítima.",
+        "explicacao_incorreta": "A identificação da vítima não faz parte do protocolo ABCDE, que é focado na estabilização das funções vitais."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto explica a sequência, e para a letra 'D' informa: 'D - Disability, neurológico, nível de consciência'."
+  },
+  {
+    "enunciado": "O futsal e o futebol de campo são semelhantes, mas qual das características, entre as opções abaixo, é uma diferença fundamental?",
+    "alternativas": {
+      "A": {
+        "texto": "O objetivo do jogo, que no futsal não é fazer gols.",
+        "explicacao_incorreta": "O objetivo de ambos os esportes é marcar gols. O texto de futsal diz: 'o objetivo desse esporte, tal qual no futebol, é fazer gols'."
+      },
+      "B": {
+        "texto": "O número de jogadores e as dimensões do espaço de jogo.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "O uso dos pés; no futsal não é permitido chutar a bola.",
+        "explicacao_incorreta": "Esta afirmação é completamente falsa. O futsal é jogado fundamentalmente com os pés."
+      },
+      "D": {
+        "texto": "A presença de um goleiro; o futsal não tem goleiro.",
+        "explicacao_incorreta": "O texto deixa claro que o futsal tem goleiro e descreve suas funções."
+      },
+      "E": {
+        "texto": "A existência de faltas; no futsal não há punição com cartões.",
+        "explicacao_incorreta": "O texto menciona que um jogador pode levar cartão amarelo ou vermelho, assim como no futebol de campo."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O primeiro parágrafo do texto sobre futsal afirma que, embora sejam semelhantes, o futsal 'possui regras específicas e diferencia-se, por exemplo, pelo número de jogadores e as dimensões do espaço de jogo'."
+  },
+  {
+    "enunciado": "Qual é a etimologia da palavra 'handebol'?",
+    "alternativas": {
+      "A": {
+        "texto": "Vem do alemão, significando 'esporte rápido'.",
+        "explicacao_incorreta": "Embora o criador seja alemão, o texto atribui a origem do nome à língua inglesa."
+      },
+      "B": {
+        "texto": "É uma homenagem ao criador do esporte, Karl Handebol.",
+        "explicacao_incorreta": "O nome do criador é Karl Schelenz, não Karl Handebol."
+      },
+      "C": {
+        "texto": "É uma palavra de origem latina que significa 'jogo de equipe'.",
+        "explicacao_incorreta": "A origem do nome não é latina, segundo o texto."
+      },
+      "D": {
+        "texto": "É proveniente da língua inglesa, onde 'hand' significa mão.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Significa 'bola ao cesto' em dinamarquês.",
+        "explicacao_incorreta": "A origem e o significado estão incorretos; a explicação do texto remete ao inglês 'hand' (mão)."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto sobre handebol explica: 'o nome dessa modalidade esportiva é proveniente da língua inglesa, visto que hand significa 'mão''."
+  },
+  {
+    "enunciado": "Qual é a principal responsabilidade do socorrista ao se deparar com uma vítima de trauma com suspeita de lesão na coluna?",
+    "alternativas": {
+      "A": {
+        "texto": "Pedir para a vítima se levantar e caminhar para testar a lesão.",
+        "explicacao_incorreta": "Esta ação é extremamente perigosa e pode causar danos permanentes. A principal preocupação é a imobilização."
+      },
+      "B": {
+        "texto": "Atentar para a imobilização e estabilização da região suspeita de lesão.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Oferecer água e comida para a vítima se acalmar.",
+        "explicacao_incorreta": "Nunca se deve oferecer líquidos ou sólidos a uma vítima inconsciente ou com suspeita de lesões graves, pois há risco de engasgo ou pode interferir em procedimentos médicos futuros."
+      },
+      "D": {
+        "texto": "Ignorar a suspeita de lesão na coluna e focar em ferimentos visíveis.",
+        "explicacao_incorreta": "A lesão na coluna é uma das mais graves e deve ser prioridade. A regra é: na dúvida, trate como se houvesse uma lesão na coluna."
+      },
+      "E": {
+        "texto": "Transportar a vítima imediatamente para o hospital no próprio carro.",
+        "explicacao_incorreta": "O transporte inadequado pode agravar uma lesão na coluna. O correto é aguardar o socorro especializado com equipamento de imobilização adequado."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Ao definir 'Vítima de Trauma', o texto orienta: 'Devemos nesses casos atentar para a imobilização e estabilização da região suspeita de lesão'."
+  },
+  {
+    "enunciado": "No futsal, o conceito de impedimento, como existe no futebol de campo, é aplicado?",
+    "alternativas": {
+      "A": {
+        "texto": "Sim, a regra de impedimento é exatamente igual à do futebol de campo.",
+        "explicacao_incorreta": "O texto afirma que não há o conceito de impedimento no futsal."
+      },
+      "B": {
+        "texto": "Sim, mas a regra é mais simples, valendo apenas dentro da área do goleiro.",
+        "explicacao_incorreta": "Não existe regra de impedimento no futsal, em nenhuma parte da quadra."
+      },
+      "C": {
+        "texto": "Não, o futsal não tem o conceito de impedimento.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Apenas em campeonatos profissionais da FIFA, mas não em jogos amadores.",
+        "explicacao_incorreta": "A regra é universal para o esporte; não há impedimento em nenhuma categoria oficial."
+      },
+      "E": {
+        "texto": "Sim, e é um dos principais motivos de paralisação do jogo.",
+        "explicacao_incorreta": "Como a regra não existe, não pode ser um motivo de paralisação."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Na página 3 do texto sobre futsal, a seguinte afirmação é feita: 'Vale ressaltar que no futsal não há o conceito de impedimento como no futebol de campo'."
+  },
+  {
+    "enunciado": "Qual o principal motivo para o handebol, apesar de sua representatividade, ser menos praticado no Brasil em comparação com futebol, vôlei e basquete?",
+    "alternativas": {
+      "A": {
+        "texto": "As regras são muito complexas e difíceis de aprender.",
+        "explicacao_incorreta": "O texto não aponta a complexidade das regras como o motivo principal."
+      },
+      "B": {
+        "texto": "O esporte é menos praticado em relação ao futebol, vôlei, basquete, etc.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Faltam quadras adequadas para a prática do esporte no país.",
+        "explicacao_incorreta": "A falta de quadras não é mencionada como a razão principal para a menor popularidade."
+      },
+      "D": {
+        "texto": "O esporte é considerado muito violento para as escolas.",
+        "explicacao_incorreta": "Não há nenhuma afirmação no texto que classifique o handebol como especialmente violento."
+      },
+      "E": {
+        "texto": "É um esporte caro, que exige equipamentos de alto custo.",
+        "explicacao_incorreta": "O texto não faz nenhuma menção ao custo dos equipamentos como uma barreira para a prática do handebol."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O último parágrafo do texto de handebol afirma: 'Mesmo que o handebol tenha certa representatividade no país, esse esporte ainda é o menos praticado em relação ao futebol, vôlei, basquete, etc'."
+  },
+  {
+    "enunciado": "Qual é a principal função do cronometrista em uma partida de futsal?",
+    "alternativas": {
+      "A": {
+        "texto": "Apitar as faltas durante o jogo.",
+        "explicacao_incorreta": "Apitar as faltas é função dos árbitros de quadra (árbitro principal e auxiliar)."
+      },
+      "B": {
+        "texto": "Controlar o tempo de jogo.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Anotar os gols e os cartões na súmula.",
+        "explicacao_incorreta": "Esta é a função do anotador, não do cronometrista."
+      },
+      "D": {
+        "texto": "Verificar se os jogadores estão com os uniformes corretos.",
+        "explicacao_incorreta": "A verificação dos equipamentos é uma tarefa dos árbitros antes do início da partida."
+      },
+      "E": {
+        "texto": "Autorizar as substituições dos jogadores.",
+        "explicacao_incorreta": "No futsal, as substituições são volantes e não precisam da autorização do cronometrista, desde que feitas na zona correta."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Na seção 'Regras e características do Futsal', o texto menciona a equipe de arbitragem: 'Além disso, há dois árbitros: o auxiliar e o principal. O cronometrista é responsável por controlar o tempo de jogo'."
+  },
+  {
+    "enunciado": "Qual a principal diferença na bola de handebol usada nas categorias masculina e feminina?",
+    "alternativas": {
+      "A": {
+        "texto": "A cor da bola é diferente para cada sexo.",
+        "explicacao_incorreta": "O texto não menciona nenhuma diferença de cor, apenas de tamanho e diâmetro."
+      },
+      "B": {
+        "texto": "A bola masculina é de couro e a feminina de borracha.",
+        "explicacao_incorreta": "O texto não faz essa distinção de material. A bola é de couro para ambas as categorias."
+      },
+      "C": {
+        "texto": "A bola masculina é maior e possui um diâmetro maior.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Não há nenhuma diferença; a mesma bola é usada por homens e mulheres.",
+        "explicacao_incorreta": "O texto especifica claramente que há diferenças no diâmetro da bola para cada sexo."
+      },
+      "E": {
+        "texto": "A bola feminina é mais pesada para compensar a menor força no arremesso.",
+        "explicacao_incorreta": "O texto de handebol não menciona o peso, apenas o diâmetro. O texto sobre futsal sim menciona peso, mas é outro esporte."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "No primeiro texto sobre handebol, é dito que 'A bola do handebol é feita de couro e para as equipes masculinas ela possui um diâmetro maior'."
+  },
+  {
+    "enunciado": "Qual o procedimento correto ao se deparar com uma vítima que não respira ou tem uma parada cardiorrespiratória, segundo o 9º mandamento do socorrista?",
+    "alternativas": {
+      "A": {
+        "texto": "Não tocar na vítima e aguardar o socorro chegar.",
+        "explicacao_incorreta": "Em caso de parada cardiorrespiratória, a ação imediata é crucial. Apenas aguardar pode ser fatal."
+      },
+      "B": {
+        "texto": "Dar preferência de atendimento às vítimas que não estejam em parada cardiorrespiratória.",
+        "explicacao_incorreta": "O texto orienta o oposto: em caso de múltiplas vítimas, a prioridade é para aquelas com maior risco de vida, como as em parada cardiorrespiratória."
+      },
+      "C": {
+        "texto": "Atender com prioridade, pois ela corre maior risco de vida.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Transportá-la imediatamente para o hospital.",
+        "explicacao_incorreta": "O ideal é iniciar as manobras de reanimação no local enquanto o socorro especializado está a caminho, pois cada segundo é vital."
+      },
+      "E": {
+        "texto": "Apenas ligar para a emergência e informar a situação.",
+        "explicacao_incorreta": "Além de ligar, o mandamento sugere que a vítima em parada cardiorrespiratória tem prioridade no atendimento, o que implica em iniciar as manobras se for capacitado."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O nono mandamento do socorrista orienta: 'Em caso de múltiplas vítimas, dê preferência àquelas que correm maior risco de vida, como por exemplo, vítima sem parada cardiorrespiratória ou que estejam sangrando muito'."
+  },
+  {
+    "enunciado": "Em que situação uma falta no futsal pode resultar em um cartão amarelo ou vermelho?",
+    "alternativas": {
+      "A": {
+        "texto": "Qualquer falta cometida, independentemente da gravidade.",
+        "explicacao_incorreta": "Assim como no futebol, as faltas são punidas com cartão dependendo da sua gravidade e da situação do jogo."
+      },
+      "B": {
+        "texto": "Apenas quando o jogador encosta a mão na bola.",
+        "explicacao_incorreta": "Tocar a mão na bola é uma falta, mas cartões são aplicados por outras infrações também, como violência."
+      },
+      "C": {
+        "texto": "Quando há desavenças entre jogadores ou violência física/verbal.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "O futsal não utiliza cartões, apenas marcação de faltas.",
+        "explicacao_incorreta": "O texto afirma explicitamente que o jogador pode levar cartão amarelo (advertência) ou vermelho (expulsão)."
+      },
+      "E": {
+        "texto": "Somente se a falta for cometida pelo goleiro fora da área.",
+        "explicacao_incorreta": "Qualquer jogador pode receber cartão, não apenas o goleiro."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto sobre futsal explica: 'As faltas podem ser cometidas quando o jogador encosta a mão na bola, quando há desavenças entre jogadores e árbitros, ou ainda, quando há violência física ou verbal. O juiz que irá decidir a gravidade da falta e o cartão que será dado'."
+  },
+  {
+    "enunciado": "Qual dos seguintes fundamentos NÃO é considerado um movimento específico do futsal?",
+    "alternativas": {
+      "A": {
+        "texto": "Drible.",
+        "explicacao_incorreta": "O drible é listado como um dos movimentos diversos do futsal."
+      },
+      "B": {
+        "texto": "Chutes.",
+        "explicacao_incorreta": "Chutes são fundamentais no futsal para a finalização a gol."
+      },
+      "C": {
+        "texto": "Cabeceios.",
+        "explicacao_incorreta": "O cabeceio é listado como um dos movimentos diversos do futsal."
+      },
+      "D": {
+        "texto": "Passes de bola.",
+        "explicacao_incorreta": "Os passes de bola são listados como um dos movimentos diversos do futsal."
+      },
+      "E": {
+        "texto": "Arremesso com as mãos.",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "O texto, na seção 'Regras e características do Futsal', menciona que o jogo 'reúne diversos movimentos desde chutes, passes de bola, dribles, cabeceios, etc.'. O arremesso com as mãos é um fundamento característico do handebol, não do futsal (exceto para o goleiro em reposições de bola)."
+  },
+  {
+    "enunciado": "Qual a principal mensagem do 10º mandamento do socorrista: 'Seja socorrista e não herói'?",
+    "alternativas": {
+      "A": {
+        "texto": "O socorrista deve sempre tentar os procedimentos mais complexos e arriscados.",
+        "explicacao_incorreta": "O mandamento prega o contrário: reconhecer os próprios limites e não tentar manobras para as quais não está capacitado."
+      },
+      "B": {
+        "texto": "O socorrista deve buscar reconhecimento e elogios por seus atos.",
+        "explicacao_incorreta": "Ser 'herói' nesse contexto significa agir de forma imprudente. O objetivo é ajudar a vítima com segurança, não buscar glória pessoal."
+      },
+      "C": {
+        "texto": "O socorrista deve agir com prudência, reconhecendo seus limites e não se arriscando desnecessariamente.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "O socorrista deve sempre agir sozinho para não dividir a responsabilidade.",
+        "explicacao_incorreta": "O mandamento 6 ('Dê ordens, peça ajuda') incentiva o trabalho em equipe, não o isolamento."
+      },
+      "E": {
+        "texto": "O socorrista não deve fazer nada, apenas esperar os verdadeiros heróis (bombeiros e médicos).",
+        "explicacao_incorreta": "Isso seria omissão de socorro. O mandamento instrui a agir, mas com bom-senso e dentro dos próprios limites de conhecimento."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O décimo mandamento, 'Seja socorrista e não herói', juntamente com o lembrete 'lembre-se do 2º mandamento' (que fala sobre a segurança do socorrista), enfatiza a importância de atuar com segurança e dentro dos próprios limites, evitando atitudes imprudentes que possam colocar a si mesmo ou à vítima em maior risco."
+  },
+  {
+    "enunciado": "Quando o handebol chegou ao Brasil e qual foi o primeiro estado a ter uma federação reconhecida?",
+    "alternativas": {
+      "A": {
+        "texto": "Chegou nos anos 30 e o primeiro estado foi o Rio de Janeiro.",
+        "explicacao_incorreta": "A primeira federação reconhecida foi em São Paulo."
+      },
+      "B": {
+        "texto": "Chegou a partir dos anos 30 e a primeira federação foi fundada em São Paulo em 1940.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Chegou em 1979 com a fundação da CBHb em Sergipe.",
+        "explicacao_incorreta": "A chegada do esporte foi anterior à fundação da Confederação Brasileira."
+      },
+      "D": {
+        "texto": "Chegou durante a Primeira Guerra Mundial e a primeira federação foi em Minas Gerais.",
+        "explicacao_incorreta": "A chegada foi posterior à Primeira Guerra, e a primeira federação foi em São Paulo."
+      },
+      "E": {
+        "texto": "Chegou em 1954 e a primeira federação foi a do Rio de Janeiro.",
+        "explicacao_incorreta": "O ano de 1954 está relacionado à fundação da primeira federação de futsal, não de handebol."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto 'Handebol no Brasil' afirma que o esporte 'passou a ser reconhecido a partir dos anos 30. Em 1940 foi fundada em São Paulo a Federação Paulista de Handebol. Esse momento foi um importante passo para a consolidação do esporte no país'."
+  },
+  {
+    "enunciado": "Qual a principal diferença entre a avaliação primária e a avaliação secundária em primeiros socorros?",
+    "alternativas": {
+      "A": {
+        "texto": "A primária é para vítimas de trauma e a secundária para vítimas clínicas.",
+        "explicacao_incorreta": "Ambas as avaliações são feitas em todos os tipos de vítimas. A diferença está no foco e no momento em que são realizadas."
+      },
+      "B": {
+        "texto": "A primária busca identificar e corrigir problemas que ameaçam a vida imediatamente (ABCDE), enquanto a secundária é uma avaliação mais detalhada da cabeça aos pés.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "A primária é feita pelo socorrista e a secundária é feita apenas pelos médicos no hospital.",
+        "explicacao_incorreta": "A avaliação secundária pode ser iniciada pelo socorrista no local, após a estabilização da vítima na avaliação primária."
+      },
+      "D": {
+        "texto": "Não há diferença; são apenas dois nomes para o mesmo procedimento.",
+        "explicacao_incorreta": "O texto apresenta as duas avaliações como etapas distintas, com objetivos diferentes."
+      },
+      "E": {
+        "texto": "A primária foca em fraturas e a secundária em hemorragias.",
+        "explicacao_incorreta": "A avaliação primária já aborda hemorragias graves (letra C). A secundária busca por fraturas e outras lesões de forma mais minuciosa."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto descreve a 'AVALIAÇÃO PRIMÁRIA' como a etapa que segue o ABCDE para identificar problemas que ameaçam a vida. Em seguida, menciona a 'AVALIAÇÃO SECUNDÁRIA' como uma 'avaliação minuciosa, a qual se realiza após a estabilização dos sinais vitais da vítima', que inclui um exame da cabeça aos pés para identificar outras lesões."
+  },
+  {
+    "enunciado": "O que acontece se um jogador de futsal comete uma falta com a mão dentro de sua própria área de gol?",
+    "alternativas": {
+      "A": {
+        "texto": "É marcado um tiro livre indireto.",
+        "explicacao_incorreta": "A falta com a mão dentro da área tem uma punição mais severa."
+      },
+      "B": {
+        "texto": "É marcado um tiro de meta para a equipe adversária.",
+        "explicacao_incorreta": "Tiro de meta é para quando a bola sai pela linha de fundo, tocada por último pelo atacante."
+      },
+      "C": {
+        "texto": "O jogador é advertido verbalmente, mas o jogo segue.",
+        "explicacao_incorreta": "A falta com a mão na área é uma infração grave que sempre paralisa o jogo e resulta em uma penalidade."
+      },
+      "D": {
+        "texto": "Provavelmente será marcado um pênalti.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "É marcado um arremesso lateral para a equipe adversária.",
+        "explicacao_incorreta": "Arremesso lateral é para quando a bola sai pela linha lateral."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "Embora o texto não detalhe especificamente a marcação de pênalti, ele se baseia nas regras do futebol. A menção à 'marca do pênalti' no diagrama da quadra e a lógica do esporte indicam que uma falta grave como a mão na bola dentro da área resulta em um tiro da marca do pênalti, ou seja, um pênalti."
+  },
+  {
+    "enunciado": "Qual dos estados, entre as opções abaixo, NÃO é destacado como possuindo equipes de destaque no cenário nacional em relação ao handebol?",
+    "alternativas": {
+      "A": {
+        "texto": "São Paulo.",
+        "explicacao_incorreta": "São Paulo é mencionado como um dos estados com equipes de destaque."
+      },
+      "B": {
+        "texto": "Minas Gerais.",
+        "explicacao_incorreta": "Minas Gerais é mencionado como um dos estados com equipes de destaque."
+      },
+      "C": {
+        "texto": "Rio de Janeiro.",
+        "explicacao_incorreta": "Rio de Janeiro é mencionado como um dos estados com equipes de destaque."
+      },
+      "D": {
+        "texto": "Paraná.",
+        "explicacao_incorreta": "Paraná é mencionado como um dos estados com equipes de destaque."
+      },
+      "E": {
+        "texto": "Acre.",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "O texto, ao falar do cenário nacional do handebol, afirma: 'Merece destaque o Campeonato Mundial de Handebol nas categorias feminina e masculina. Atualmente diversos estados possuem equipes de handebol com destaques para São Paulo, Minas Gerais, Rio de Janeiro e Paraná'. O Acre não é mencionado."
+  },
+  {
+    "enunciado": "De acordo com os '10 mandamentos do Socorrista', o que se deve fazer antes de agir, logo após manter a calma?",
+    "alternativas": {
+      "A": {
+        "texto": "Mover a vítima para um local mais confortável.",
+        "explicacao_incorreta": "Mover a vítima sem critério é perigoso. A segunda orientação é pensar na ordem de segurança."
+      },
+      "B": {
+        "texto": "Ter em mente a seguinte ordem de segurança: o socorrista, a equipe (se houver) e por último a vítima.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Iniciar imediatamente a massagem cardíaca.",
+        "explicacao_incorreta": "A massagem cardíaca só deve ser iniciada se a vítima não tiver pulso e não estiver respirando, o que é verificado na avaliação, não antes de pensar na segurança."
+      },
+      "D": {
+        "texto": "Distribuir tarefas para os curiosos.",
+        "explicacao_incorreta": "Distribuir tarefas é o sétimo mandamento, uma ação posterior."
+      },
+      "E": {
+        "texto": "Ligar para a família da vítima.",
+        "explicacao_incorreta": "A prioridade é o socorro médico, não contatar a família. O segundo mandamento foca na segurança da cena."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O segundo mandamento do socorrista é claro: '2º - Tenha em mente a seguinte ordem de segurança quando você estiver prestando socorro: primeiro eu (o socorrista), depois minha equipe (incluindo os transeuntes) e por último a vítima. Isso parece ser contraditório à primeira vista, mas tem o intuito de não gerar novas vítimas'."
+  },
+  {
+    "enunciado": "Qual dos campeonatos de futsal, entre as opções abaixo, NÃO é organizado pela FIFA?",
+    "alternativas": {
+      "A": {
+        "texto": "Copa Mundial de Futsal da FIFA.",
+        "explicacao_incorreta": "Como o próprio nome diz, este campeonato é organizado pela FIFA."
+      },
+      "B": {
+        "texto": "Campeonato Mundial de Futebol de Salão da AMF.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Todos os campeonatos internacionais são da FIFA.",
+        "explicacao_incorreta": "O texto menciona que existem campeonatos organizados pela Associação Mundial de Futsal (AMF), que é distinta da FIFA."
+      },
+      "D": {
+        "texto": "Liga dos Campeões de Futsal da UEFA.",
+        "explicacao_incorreta": "Embora não mencionado diretamente, a UEFA é afiliada à FIFA, então seus campeonatos estão sob a égide da FIFA."
+      },
+      "E": {
+        "texto": "Copa América de Futsal.",
+        "explicacao_incorreta": "A Copa América é organizada pela CONMEBOL, que é a confederação sul-americana filiada à FIFA."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto afirma: 'Atualmente existem diversos campeonatos de futsal no Brasil e no mundo. Merecem destaques a Copa Mundial de Futsal da FIFA e o Campeonato Mundial de Futebol de Salão da AMF'. Isso mostra que a AMF organiza um campeonato mundial distinto do da FIFA."
+  }
+]
